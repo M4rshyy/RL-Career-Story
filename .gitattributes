@@ -1,0 +1,4 @@
+# Kept byte for byte: cmd.exe needs these line endings.
+*.bat -text
+*.cmd -text
+*.dll binary

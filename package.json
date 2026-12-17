@@ -1,0 +1,9 @@
+{
+  "name": "rl-career-story",
+  "version": "1.0.0",
+  "private": true,
+  "author": "marshy (m_arshy)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/M4rshyy/RL-Career-Story" },
+  "description": "A story add-on for RL Career Hub's Player Career."
+}
